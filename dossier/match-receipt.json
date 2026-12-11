@@ -1,0 +1,1170 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2",
+  "handoff_bytes": 17776,
+  "handoff_sha256": "3e321d37c7481d8954719f93674e05045df77e986bebc678f304d0dfc649b71f",
+  "checked_at": "2026-11-29T20:38:59.018041+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 588160,
+      "sha256": "d9a587a2845530a784696d48f358ed7f688f14959ff85bf4aaf365dbdd9f5d4b",
+      "claimed": "d9a587a2845530a784696d48f358ed7f688f14959ff85bf4aaf365dbdd9f5d4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.sdfb",
+      "bytes": 292672,
+      "sha256": "6c84f95de85b19b4ef03305a7af4ebc86c62ec91b4a82816b8eb6f0d71a86937",
+      "claimed": "6c84f95de85b19b4ef03305a7af4ebc86c62ec91b4a82816b8eb6f0d71a86937"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.hmc",
+      "bytes": 14315856,
+      "sha256": "dfeaa92d8edae2ffd37dd626a68ab4247cced11124c841340b89912e3f924631",
+      "claimed": "dfeaa92d8edae2ffd37dd626a68ab4247cced11124c841340b89912e3f924631"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\element.q42",
+      "bytes": 6311,
+      "sha256": "c105100313d8a57b26f85c7ff184e05492a296265898ca96b32eeb820e3b7f83",
+      "claimed": "c105100313d8a57b26f85c7ff184e05492a296265898ca96b32eeb820e3b7f83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "878e59b7d381b6015596984b97a9a032bcffa2f00d4faf11ca3717c5c4c37331",
+      "claimed": "878e59b7d381b6015596984b97a9a032bcffa2f00d4faf11ca3717c5c4c37331"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 151491,
+      "sha256": "e7cc936603689ca79af0158fe12d3e808b09752e53682e060e8a51fb427403d7",
+      "claimed": "e7cc936603689ca79af0158fe12d3e808b09752e53682e060e8a51fb427403d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 151772,
+      "sha256": "af8e379e96d995fc5d39a1ad1d8e039dffb4d3d8cddcf2a10301da89bc92a511",
+      "claimed": "af8e379e96d995fc5d39a1ad1d8e039dffb4d3d8cddcf2a10301da89bc92a511"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 152990,
+      "sha256": "b01da2d3d688f574739ee029f35982f306238dae7f53484adea9b0c1f54bd0c7",
+      "claimed": "b01da2d3d688f574739ee029f35982f306238dae7f53484adea9b0c1f54bd0c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.hmc",
+      "bytes": 14315856,
+      "sha256": "dfeaa92d8edae2ffd37dd626a68ab4247cced11124c841340b89912e3f924631",
+      "claimed": "dfeaa92d8edae2ffd37dd626a68ab4247cced11124c841340b89912e3f924631"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\native-geometry-and-fluids.json",
+      "bytes": 24942,
+      "sha256": "4d9943c8ed60892ab17eb73b4699176e0134e5dc8e20c80fa694d71ec8e24162",
+      "claimed": "4d9943c8ed60892ab17eb73b4699176e0134e5dc8e20c80fa694d71ec8e24162"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\native-model-validation.json",
+      "bytes": 3899,
+      "sha256": "20252681a885319c1fd640dff5636cfdf8f6d62332497d5cd7ae651692f41ff5",
+      "claimed": "20252681a885319c1fd640dff5636cfdf8f6d62332497d5cd7ae651692f41ff5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\native-output-verification.json",
+      "bytes": 11410,
+      "sha256": "840f2758c3b7d91c848a315ad06d1a19a48043eadbe224597c488750c9b4b8bc",
+      "claimed": "840f2758c3b7d91c848a315ad06d1a19a48043eadbe224597c488750c9b4b8bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\semantic-parity.json",
+      "bytes": 9348,
+      "sha256": "806e239a93e8f3345c832f0ed17e26c8d1277e1358a3c36ec4d58a3cfb5ed3cc",
+      "claimed": "806e239a93e8f3345c832f0ed17e26c8d1277e1358a3c36ec4d58a3cfb5ed3cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\ontology-readback.json",
+      "bytes": 2888,
+      "sha256": "31dfea57b81d9b3827590b17dbf51fd10f306b9049d7715d6a1ce7b168dd7a10",
+      "claimed": "31dfea57b81d9b3827590b17dbf51fd10f306b9049d7715d6a1ce7b168dd7a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\selection.json",
+      "bytes": 6112,
+      "sha256": "be8d7ee98c3610e91fbcce9f0c90fe2893b5b5b93a0b6bb5d374d51bef46eeeb",
+      "claimed": "be8d7ee98c3610e91fbcce9f0c90fe2893b5b5b93a0b6bb5d374d51bef46eeeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\amnion-section-source.10d",
+      "bytes": 787136,
+      "sha256": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0",
+      "claimed": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\amnion-section-source.sdfb",
+      "bytes": 588736,
+      "sha256": "75616b30f4e31d9fc7569d62d5add5ebf2496ba5d702895266c170b6521a6726",
+      "claimed": "75616b30f4e31d9fc7569d62d5add5ebf2496ba5d702895266c170b6521a6726"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\bed-section-source.10d",
+      "bytes": 325952,
+      "sha256": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64",
+      "claimed": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\bed-section-source.sdfb",
+      "bytes": 218944,
+      "sha256": "157f2355d7aec30fa4310f1d8035feca404829c0a7df9f1fd9b77761756e1cbc",
+      "claimed": "157f2355d7aec30fa4310f1d8035feca404829c0a7df9f1fd9b77761756e1cbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\gastric-section-source.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344",
+      "claimed": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered\\gastric-section-source.sdfb",
+      "bytes": 387136,
+      "sha256": "48515cd26fe817537cad385b8da8a8772db0adf53d306e5878ecd6af1ea156a2",
+      "claimed": "48515cd26fe817537cad385b8da8a8772db0adf53d306e5878ecd6af1ea156a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\sections\\axial-umbilical-placental-insertion.json",
+      "bytes": 1280,
+      "sha256": "2d36174d42726acad8b95d9cc78784b95cf2e90747715390f207efe1c69aaa21",
+      "claimed": "2d36174d42726acad8b95d9cc78784b95cf2e90747715390f207efe1c69aaa21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350",
+      "claimed": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc",
+      "claimed": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\diagnostics\\exact-axial-umbilical-placental-insertion.json",
+      "bytes": 1279,
+      "sha256": "1bda50687a427ec199d023b29257997120a00765b6ccf16619e63d527c2e20bc",
+      "claimed": "1bda50687a427ec199d023b29257997120a00765b6ccf16619e63d527c2e20bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "c2b048cc34e2d9359868cbac8fe1292b159172ad4241e0195fbdf2790b54ad7c",
+      "claimed": "c2b048cc34e2d9359868cbac8fe1292b159172ad4241e0195fbdf2790b54ad7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "34bc632f4c5797f2194e1d6970078b70fdf932ccb625814dfbf57bc246e4a390",
+      "claimed": "34bc632f4c5797f2194e1d6970078b70fdf932ccb625814dfbf57bc246e4a390"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\dissection\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c",
+      "claimed": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\dissection\\placed-fluid-compartments.png",
+      "bytes": 51766,
+      "sha256": "24c35efb1681f0fc2d6b3413dea6caffd2024fa706ea8c9367c5cf81c7a80baa",
+      "claimed": "24c35efb1681f0fc2d6b3413dea6caffd2024fa706ea8c9367c5cf81c7a80baa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\dissection\\registered-maternal-fetal-dissection.10d",
+      "bytes": 622528,
+      "sha256": "40317b90d6ef1f619dcb81faaee34d9ce561e1a046011e832dfd4f0cc5e05de0",
+      "claimed": "40317b90d6ef1f619dcb81faaee34d9ce561e1a046011e832dfd4f0cc5e05de0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\dissection\\registered-maternal-fetal-dissection.png",
+      "bytes": 57764,
+      "sha256": "9c1e57d83d3fa83c8adcbeba89649917d50804de8faf71ed2b505670d6246a00",
+      "claimed": "9c1e57d83d3fa83c8adcbeba89649917d50804de8faf71ed2b505670d6246a00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\dissection\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7",
+      "claimed": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\anatomical-window.json",
+      "bytes": 2024,
+      "sha256": "5fad5fee6eca95e65c753bd7ad84c564e7eaa505bba00ae3512a059f87e06a3c",
+      "claimed": "5fad5fee6eca95e65c753bd7ad84c564e7eaa505bba00ae3512a059f87e06a3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\anatomical-window.10d",
+      "bytes": 489600,
+      "sha256": "b8c428db647feea6a3478e4415d746cf9e6abab1440ea2468354b71b4db9eaa7",
+      "claimed": "b8c428db647feea6a3478e4415d746cf9e6abab1440ea2468354b71b4db9eaa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\review-receipt.json",
+      "bytes": 3759,
+      "sha256": "3dbbc8e7595cae5976f9cac23c7beb346e4c6946dbc0ba58b5add1b26bd9edbf",
+      "claimed": "3dbbc8e7595cae5976f9cac23c7beb346e4c6946dbc0ba58b5add1b26bd9edbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\anatomical-window.vibe",
+      "bytes": 313307,
+      "sha256": "d8c8a520fe94c3bc927eeb76ef8628a3f3f23d3dcf142aafe1f724638daca1b2",
+      "claimed": "d8c8a520fe94c3bc927eeb76ef8628a3f3f23d3dcf142aafe1f724638daca1b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\front-view-assumed.png",
+      "bytes": 221021,
+      "sha256": "2c98d83228637a629b66bbd56b99f8a803488ccb28bad9da1ce846635d20d8f0",
+      "claimed": "2c98d83228637a629b66bbd56b99f8a803488ccb28bad9da1ce846635d20d8f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\side-view-assumed.png",
+      "bytes": 256443,
+      "sha256": "2c89125babfe8add9a979193f821a5cbb6cee7cbc9fb2ef3a5d2d17bfb4ac7f9",
+      "claimed": "2c89125babfe8add9a979193f821a5cbb6cee7cbc9fb2ef3a5d2d17bfb4ac7f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\visibility\\three-quarter-view-assumed.png",
+      "bytes": 280479,
+      "sha256": "b0c9887b8cd99747bec95a552e79018d2c0d3a797b375c24dfcf18f232862fd9",
+      "claimed": "b0c9887b8cd99747bec95a552e79018d2c0d3a797b375c24dfcf18f232862fd9"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\geometry-probe.hmc",
+      "bytes": 641480,
+      "sha256": "88a71808a48a68bb1dd15951d740b962e374e3d7515e8d4be98e613d141872ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\geometry-probe.hmc",
+      "bytes": 633294,
+      "sha256": "0af66fd8f8babe8b9603266bd42b69dae6167fd350c835368585aa81fcc71dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\geometry-probe.hmc",
+      "bytes": 604613,
+      "sha256": "663461979ed7b5c227f0f5b12c81a98eb9bace89164bcb4695c458c15ff6c896"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\geometry-probe.hmc",
+      "bytes": 612812,
+      "sha256": "ece440a65c953b2b8d7a275b6277b9284f79f47429be5169a0312705a457043d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\geometry-probe.hmc",
+      "bytes": 612807,
+      "sha256": "73c397eb5198bb157b03d0137175f76ed9eb89ad4a025960b4dbf17541667025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\geometry-probe.hmc",
+      "bytes": 698822,
+      "sha256": "5332ff466e2e90f118c8b813a361bfed39ce8c1168c96dab76b6860bf366737f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\geometry-probe.hmc",
+      "bytes": 698822,
+      "sha256": "5332ff466e2e90f118c8b813a361bfed39ce8c1168c96dab76b6860bf366737f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.hmc",
+      "bytes": 10857099,
+      "sha256": "879136984be2c7c73117c6b8049829378dc356695a7671ae993ba9f3aa1482fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.hmc",
+      "bytes": 10857099,
+      "sha256": "879136984be2c7c73117c6b8049829378dc356695a7671ae993ba9f3aa1482fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window\\dissections.hmc",
+      "bytes": 1227957,
+      "sha256": "d0a1ce6bf6fa1a03c684fcc8cf587cabf4d4b3ba1e7d539be376587890ee4dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window-open\\dissections.hmc",
+      "bytes": 1178812,
+      "sha256": "c9a5cd7278cd8f5ec588745f9a4014421b691c8f52af191c8159fb2081a5628e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\cuts-amnion-neck-refined\\sections-and-controls.hmc",
+      "bytes": 2209467,
+      "sha256": "7b8e2568778bd13983851b77ea03f96f768e54e6b7191fe50b1ac3b003b0b13c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\dissections\\dissections.hmc",
+      "bytes": 1322159,
+      "sha256": "93abc9d2e81612d155ad85d594a55de50b31e3f4b6dbd2f40e12672337bf0fc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\whole-neutral\\whole-neutral.hmc",
+      "bytes": 1103579,
+      "sha256": "92b9865cbf7dd84513d6823b89b278a8982ad1795ab0fd4178d6a4e66c8a3f37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion\\amnion.hmc",
+      "bytes": 820776,
+      "sha256": "293eac0fe5c8555c365a02384faabfbfa04f783a900b2d6939938daf8cf7688e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion-neck-refined\\amnion-neck-refined.hmc",
+      "bytes": 1562188,
+      "sha256": "4f58e48700e44fde1953dc0ec332e3ae885521636256d9a74f55c7f5ef17896d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion-refined\\amnion-refined.hmc",
+      "bytes": 3642940,
+      "sha256": "7956f06dc9c688e2a317fa133d25dad52463be4336a70211ee8d199d429751fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\bed\\bed.hmc",
+      "bytes": 730655,
+      "sha256": "8a0f3fb673372ebf71a0564c0360d5cecfaaa2f668287469962fdb4964283447"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts\\sections-and-controls.hmc",
+      "bytes": 1808044,
+      "sha256": "feb0408eca738d89efb236bef01a39b1114c38aaeae34eef15a79a64b4abb2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts-amnion-neck-refined\\sections-and-controls.hmc",
+      "bytes": 2180782,
+      "sha256": "828a788a7bd9924715224afd22ed1fefbea7e2347646cbfda37b25a509fb4399"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\dissections\\dissections.hmc",
+      "bytes": 1195185,
+      "sha256": "3df4ca8091175185cbe9858f554691205896e550e0e5596042cca04439b6346a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\gastric-insertion-level\\exact.hmc",
+      "bytes": 476704,
+      "sha256": "72a952e03ae61a4fe8ac8f6b23c98babd6b5d5f5788c9145082820b52fbbb79d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\gastric-refined\\gastric-refined.hmc",
+      "bytes": 1025603,
+      "sha256": "a814bcaeae243f27747154a3ffb9f44e003ad1492c564ee321479437c560e354"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\retained-initial-visual\\dissections.hmc",
+      "bytes": 1076397,
+      "sha256": "93b2f45fc584cfea80b0774d0bcf138fc107244da65886df36b547f663191ab4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\whole-neutral\\whole-neutral.hmc",
+      "bytes": 1054425,
+      "sha256": "95d06eafc53736f4eaa0431102701de68086d249216d892b8272a891887cbe3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\amnion\\amnion.hmc",
+      "bytes": 812584,
+      "sha256": "e1de7ae3183aece31caf766678fb00ecd95243b27282f83090ced588fad0a606"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\bed\\bed.hmc",
+      "bytes": 722471,
+      "sha256": "29f39388b1f683ad05a6577e80d30df7cf8b0d755dd1836ea8e3d91d98edd11b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\cuts\\sections-and-controls.hmc",
+      "bytes": 1791666,
+      "sha256": "8bbd526ec5888355afe4df1bf570f40656d38f8e8d3769b01a543d17d8cc638c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\dissections\\dissections.hmc",
+      "bytes": 1072304,
+      "sha256": "2236387f41d3e1ec021dc632fc247a275f50ebbd3e75c8ef3896d325b8a660d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\gastric-refined\\gastric-refined.hmc",
+      "bytes": 1025603,
+      "sha256": "9825edbf5330f49ce8c908860252d2b959ce8702587c773e241d19f224fca5cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\whole-neutral\\whole-neutral.hmc",
+      "bytes": 1038040,
+      "sha256": "c064fae918897fec81958634a01e40ef589affd68ac8ea2977cee2f59904d2d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-c\\dissections\\dissections.hmc",
+      "bytes": 1072304,
+      "sha256": "e245b7e3926fda7d5bf2f89c421a3f04abd623d09d31386bf952112c86f5b5da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 559616,
+      "sha256": "971d257154adb3456be07c7d6d61e4af573a2398c7b03c1715984c5792741a3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 559616,
+      "sha256": "971d257154adb3456be07c7d6d61e4af573a2398c7b03c1715984c5792741a3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\dissection\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\dissection\\registered-maternal-fetal-dissection.10d",
+      "bytes": 521024,
+      "sha256": "9afaf0afde382dc972b7d779d75720291eb2d4839d2c4d40d03a6edc7e9ead99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\dissection\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\registered\\amnion-section-source.10d",
+      "bytes": 787136,
+      "sha256": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\registered\\bed-section-source.10d",
+      "bytes": 325952,
+      "sha256": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\registered\\gastric-section-source.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\dissection\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\dissection\\registered-maternal-fetal-dissection.10d",
+      "bytes": 521024,
+      "sha256": "9afaf0afde382dc972b7d779d75720291eb2d4839d2c4d40d03a6edc7e9ead99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\dissection\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\registered\\amnion-section-source.10d",
+      "bytes": 787136,
+      "sha256": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\registered\\bed-section-source.10d",
+      "bytes": 325952,
+      "sha256": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\registered\\gastric-section-source.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\abdominopelvic_wall.10d",
+      "bytes": 26944,
+      "sha256": "d55135e35af1bce6756cb6e1a30610c41f0b31086711672d4fc2aa8880605f38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\gastric_inner.10d",
+      "bytes": 9920,
+      "sha256": "c76dc6ad1d899b95e12e737cfb0f935bbf2ee764fee7aeebd4b74b3f6f56f92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\mounted_wall.10d",
+      "bytes": 288512,
+      "sha256": "0d6e29efe7af4b1c3c88407b71c7f54191e7a9ef443ffb5a15ecf81f22e30d33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\umbilical_cord.10d",
+      "bytes": 17216,
+      "sha256": "b0acd733a9a839471437105eb48edd96d0d2c02e17e4e6f46c33a1fe43a7bf1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f-invalid\\export\\uterus_outer.10d",
+      "bytes": 37696,
+      "sha256": "641c109cc9110ed44e56f3b31f4d78b2eddb99af4a547d1ca0ced24088449c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\whole-neutral\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 588160,
+      "sha256": "d9a587a2845530a784696d48f358ed7f688f14959ff85bf4aaf365dbdd9f5d4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\dissections\\export\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\dissections\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 622528,
+      "sha256": "40317b90d6ef1f619dcb81faaee34d9ce561e1a046011e832dfd4f0cc5e05de0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\dissections\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window-open\\export\\placed-fluid-compartments.10d",
+      "bytes": 171584,
+      "sha256": "e2d58cea8c2518d582b5157d8eb76520f28dd5eeec1b2fd4fad89b03cdbea888"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window-open\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 489600,
+      "sha256": "b8c428db647feea6a3478e4415d746cf9e6abab1440ea2468354b71b4db9eaa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window-open\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window\\export\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 521024,
+      "sha256": "9afaf0afde382dc972b7d779d75720291eb2d4839d2c4d40d03a6edc7e9ead99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\anatomical-window\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\whole-neutral\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 559616,
+      "sha256": "971d257154adb3456be07c7d6d61e4af573a2398c7b03c1715984c5792741a3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\retained-initial-visual\\export\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\retained-initial-visual\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 432576,
+      "sha256": "f100ddccc17ae92ca84f2fc2abfe525d97ca1395f4f48495741a4b9b304093f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\retained-initial-visual\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\gastric-refined\\export\\gastric-refined.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\dissections\\export\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\dissections\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 521024,
+      "sha256": "9afaf0afde382dc972b7d779d75720291eb2d4839d2c4d40d03a6edc7e9ead99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\dissections\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\bed\\export\\bed.10d",
+      "bytes": 325952,
+      "sha256": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion-refined\\export\\amnion-refined.10d",
+      "bytes": 1827392,
+      "sha256": "d05e7682afb0dc4e9f58cfcd4e4e40af1ee835fbae845df8e78172ec8e7b691f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion-neck-refined\\export\\amnion-neck-refined.10d",
+      "bytes": 787136,
+      "sha256": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\amnion\\export\\amnion.10d",
+      "bytes": 417344,
+      "sha256": "f1c50d7d8b275d1e228fdf68d1cc26ac29fb6d78000260ad667c14b9ac77e3fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\whole-neutral\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 550400,
+      "sha256": "31c7f2f6b8515f7cc6f7e435b5ad0472b35c515b8c3abeb9e0587e40174f11d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\gastric-refined\\export\\gastric-refined.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\dissections\\export\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\dissections\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 432320,
+      "sha256": "32b7c7fe05513d3b19d4dcdab2c80782a9f0cc8bade1fd7ab49b5519a6a2e96a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\dissections\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "57f2230806126f243fceeb2fe4fdfd434d8e6ba9e21cfec1d75c4c1d26d459ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\bed\\export\\bed.10d",
+      "bytes": 320192,
+      "sha256": "1a2ceb2f77eae144e7ae4cfe137cc3adc75472ed3ccd454c3a15c078e5afb90e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\amnion\\export\\amnion.10d",
+      "bytes": 411584,
+      "sha256": "1f80fad289df9b880659c3148e43544ee0aedb37a5a2c0abb337bc108c82b9d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-c\\dissections\\export\\placed-fluid-compartments.10d",
+      "bytes": 192576,
+      "sha256": "395814c37c405642a3015ced18653e94a5a93b20aa147fd6b9bc473bdb7c35cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-c\\dissections\\export\\registered-maternal-fetal-dissection.10d",
+      "bytes": 428864,
+      "sha256": "a030fb229bc6bebae4f0131bd191e6a0d170897fb5a1010d75b007559d6a257d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-c\\dissections\\export\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "57f2230806126f243fceeb2fe4fdfd434d8e6ba9e21cfec1d75c4c1d26d459ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\abdominopelvic_wall.10d",
+      "bytes": 26944,
+      "sha256": "d55135e35af1bce6756cb6e1a30610c41f0b31086711672d4fc2aa8880605f38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\gastric_inner.10d",
+      "bytes": 9920,
+      "sha256": "c76dc6ad1d899b95e12e737cfb0f935bbf2ee764fee7aeebd4b74b3f6f56f92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\mounted_wall.10d",
+      "bytes": 288512,
+      "sha256": "0d6e29efe7af4b1c3c88407b71c7f54191e7a9ef443ffb5a15ecf81f22e30d33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\umbilical_cord.10d",
+      "bytes": 17216,
+      "sha256": "b0acd733a9a839471437105eb48edd96d0d2c02e17e4e6f46c33a1fe43a7bf1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-f\\export\\uterus_outer.10d",
+      "bytes": 37696,
+      "sha256": "641c109cc9110ed44e56f3b31f4d78b2eddb99af4a547d1ca0ced24088449c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\abdominopelvic_wall.10d",
+      "bytes": 12032,
+      "sha256": "4d2e61be21549f946b2a7b940c1e7b0ba2df098b47a7cd7c54233a612a3f2549"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\gastric_inner.10d",
+      "bytes": 9920,
+      "sha256": "c76dc6ad1d899b95e12e737cfb0f935bbf2ee764fee7aeebd4b74b3f6f56f92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\mounted_wall.10d",
+      "bytes": 246144,
+      "sha256": "e6abec649a29c94c003831d27e876d15aeec923b0f551276da56818134de10e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\umbilical_cord.10d",
+      "bytes": 17216,
+      "sha256": "b0acd733a9a839471437105eb48edd96d0d2c02e17e4e6f46c33a1fe43a7bf1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-e\\export\\uterus_outer.10d",
+      "bytes": 37696,
+      "sha256": "641c109cc9110ed44e56f3b31f4d78b2eddb99af4a547d1ca0ced24088449c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\abdominopelvic_wall.10d",
+      "bytes": 12032,
+      "sha256": "4d2e61be21549f946b2a7b940c1e7b0ba2df098b47a7cd7c54233a612a3f2549"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\gastric_inner.10d",
+      "bytes": 9920,
+      "sha256": "c76dc6ad1d899b95e12e737cfb0f935bbf2ee764fee7aeebd4b74b3f6f56f92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\mounted_wall.10d",
+      "bytes": 246144,
+      "sha256": "403546eef4502c9e3773b9e1ae0246c85730ad723f9173465385953bd6abaf12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\umbilical_cord.10d",
+      "bytes": 17216,
+      "sha256": "b0acd733a9a839471437105eb48edd96d0d2c02e17e4e6f46c33a1fe43a7bf1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-d\\export\\uterus_outer.10d",
+      "bytes": 37696,
+      "sha256": "cc312105ddbf3f9d6adc7ac9827251120ab6e56bcb0283d9e7894e94591e696b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\abdominopelvic_wall.10d",
+      "bytes": 12032,
+      "sha256": "4d2e61be21549f946b2a7b940c1e7b0ba2df098b47a7cd7c54233a612a3f2549"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\gastric_inner.10d",
+      "bytes": 9920,
+      "sha256": "c76dc6ad1d899b95e12e737cfb0f935bbf2ee764fee7aeebd4b74b3f6f56f92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\mounted_wall.10d",
+      "bytes": 244416,
+      "sha256": "90aaa000227cf512d3d852b7fc83366391da8af832e1c10f511e7164043c4b28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\umbilical_cord.10d",
+      "bytes": 16576,
+      "sha256": "77205bbc69e553a7e3551f412ae570f43a0bbd01ed807c0000a6f1d3041201e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-c\\export\\uterus_outer.10d",
+      "bytes": 37696,
+      "sha256": "cc312105ddbf3f9d6adc7ac9827251120ab6e56bcb0283d9e7894e94591e696b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\abdominopelvic_wall.10d",
+      "bytes": 16192,
+      "sha256": "4de99ec9f170c9b320e4350043e985349b8413684c1f3fe9722928c6f7703567"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "7b0a5e464dc79bef3728683909e6756138e5488fc3a42ac79aaa5b394c33d2ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\gastric_inner.10d",
+      "bytes": 14528,
+      "sha256": "21c33e922f5ad267933e9bc37fe1d2c4714443bcde1a08f46e148be0b1793297"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\maternal_blood_inner.10d",
+      "bytes": 16128,
+      "sha256": "59f9a70cad70a4e74b6011acd809e1b0b1238d13a549104aff778e2848ce7fe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\mounted_wall.10d",
+      "bytes": 255616,
+      "sha256": "097a906e7eca571a77c5626722479ad9e7a29416de8930461ffcd282f47152e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\umbilical_cord.10d",
+      "bytes": 16832,
+      "sha256": "f9ef2b406a13e0a6aedc8a183d0f09815931b761ea24420d072be27c0c71942b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-b\\export\\uterus_outer.10d",
+      "bytes": 37952,
+      "sha256": "48a11fac6c0315b201ac605e37292a9dc7139147e8e29f210363c0dc5b59d337"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\abdominopelvic_wall.10d",
+      "bytes": 16192,
+      "sha256": "4de99ec9f170c9b320e4350043e985349b8413684c1f3fe9722928c6f7703567"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\amnion_inner.10d",
+      "bytes": 29568,
+      "sha256": "41fc5caf361dda4a97996dce11ea6c25e06ef04bd086a9b40c29b1890eff4cef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\fetal_surface.10d",
+      "bytes": 23872,
+      "sha256": "a36d0f181949484e4a255a4f5841bc9c2bb497f59349d631e7a9d1b0e85f0ae2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\gastric_inner.10d",
+      "bytes": 20736,
+      "sha256": "cefcb5a7b68651926d94aa95b8b007bc80013e640dc1b326ecc5f80982dd4ace"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\maternal_blood_inner.10d",
+      "bytes": 16704,
+      "sha256": "bee17aa629447383f8cf67ec8927d4d0c9f558f70cd9b8a125da59262dad2ba5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\mounted_wall.10d",
+      "bytes": 256192,
+      "sha256": "e84058d3a2348a2056506264d37c395e28f50c61e69036c6d1276f35ebac0f0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\umbilical_cord.10d",
+      "bytes": 16192,
+      "sha256": "068cfeebbc11340a6c8eef735de08b02f89103e68146a15c8045f35de0449fd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\probe-a\\export\\uterus_outer.10d",
+      "bytes": 37952,
+      "sha256": "48a11fac6c0315b201ac605e37292a9dc7139147e8e29f210363c0dc5b59d337"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.10d",
+      "bytes": 588160,
+      "sha256": "d9a587a2845530a784696d48f358ed7f688f14959ff85bf4aaf365dbdd9f5d4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\dissection\\placed-fluid-compartments.10d",
+      "bytes": 196544,
+      "sha256": "b5af936d6bbdf5717fbb2951151ab68271b456a40beb9ba3fb6eabaa73ed6d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\dissection\\registered-maternal-fetal-dissection.10d",
+      "bytes": 622528,
+      "sha256": "40317b90d6ef1f619dcb81faaee34d9ce561e1a046011e832dfd4f0cc5e05de0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\dissection\\registered-placental-disk.10d",
+      "bytes": 52800,
+      "sha256": "7b63052470d70ccb015339e26e6e358c65716511fa0894ffcc35631d653bcdc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\registered\\amnion-section-source.10d",
+      "bytes": 787136,
+      "sha256": "e26f94409812ae72772b27714f95a8ccec780a3367fa8d8f55d03db4f94cc3f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\registered\\bed-section-source.10d",
+      "bytes": 325952,
+      "sha256": "4796a8f7163d801f9e2cb54e23dd3f0e2a0ad3264e34dabba7a82acf8f689c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\registered\\gastric-section-source.10d",
+      "bytes": 454464,
+      "sha256": "a03b3c6233e9598ff411df1a5965f33bbe0896d590462afe944c5402c4f13344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\visibility\\anatomical-window.10d",
+      "bytes": 489600,
+      "sha256": "b8c428db647feea6a3478e4415d746cf9e6abab1440ea2468354b71b4db9eaa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\semantic-prior-axial-offset\\element.q42",
+      "bytes": 6312,
+      "sha256": "760068f88136d353713ccb7ea2609e6025d2af51ca93a29ec3928f083cee3373"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\semantic-prior-axial-offset\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6312,
+      "sha256": "29f2b4d3ce74171ea832af1bd87fa53f129ce8af783a2dc53bdef20753850b28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\semantic-prior-offset-label\\element.q42",
+      "bytes": 6290,
+      "sha256": "b2ac0c3437fa516bcb220c79fc66c2a1008741e219276b15d8d2f742972236ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\semantic-prior-offset-label\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6290,
+      "sha256": "983b83806279a4506ce2dd71a4135b039f710bd6569107521b7982c3c1572198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\element.q42",
+      "bytes": 6311,
+      "sha256": "d86979483d9697b1e3ee621eb065086f7e509344e0f3bbeb5bbd4b9b7aba29fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "6ef57020a80cabb9928618ae5ff2f966a53be76a91c20ef6ec2d31c485bbd600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\element.q42",
+      "bytes": 6311,
+      "sha256": "d86979483d9697b1e3ee621eb065086f7e509344e0f3bbeb5bbd4b9b7aba29fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "6ef57020a80cabb9928618ae5ff2f966a53be76a91c20ef6ec2d31c485bbd600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\element.q42",
+      "bytes": 6311,
+      "sha256": "d86979483d9697b1e3ee621eb065086f7e509344e0f3bbeb5bbd4b9b7aba29fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "6ef57020a80cabb9928618ae5ff2f966a53be76a91c20ef6ec2d31c485bbd600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\element.q42",
+      "bytes": 6311,
+      "sha256": "c105100313d8a57b26f85c7ff184e05492a296265898ca96b32eeb820e3b7f83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "878e59b7d381b6015596984b97a9a032bcffa2f00d4faf11ca3717c5c4c37331"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 6311,
+      "sha256": "c105100313d8a57b26f85c7ff184e05492a296265898ca96b32eeb820e3b7f83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2.q42",
+      "bytes": 6311,
+      "sha256": "878e59b7d381b6015596984b97a9a032bcffa2f00d4faf11ca3717c5c4c37331"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "db2e957d422382dfb7125810756085a1debeae82ac0d60f1fc8741b48d1e6777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "db2e957d422382dfb7125810756085a1debeae82ac0d60f1fc8741b48d1e6777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\cuts-amnion-neck-refined\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "34bc632f4c5797f2194e1d6970078b70fdf932ccb625814dfbf57bc246e4a390"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\cuts-amnion-neck-refined\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts-amnion-neck-refined\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "db2e957d422382dfb7125810756085a1debeae82ac0d60f1fc8741b48d1e6777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts-amnion-neck-refined\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "db2e957d422382dfb7125810756085a1debeae82ac0d60f1fc8741b48d1e6777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1278,
+      "sha256": "bac944f53d247242ac7bd9868840a92fdd3eaa89e6b29a42e70b6b240acd5563"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\cuts\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "a1111df927421696acd43b0cc04e64b4c705a56ed7941129a671aab92d6fe1b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\cuts\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1278,
+      "sha256": "0aa5ade2f5cec0806f8b59c68a3526f486401a447bc0c1f41c2c0b4b5ced20b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\diagnostics\\exact-midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1275,
+      "sha256": "34bc632f4c5797f2194e1d6970078b70fdf932ccb625814dfbf57bc246e4a390"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\sections\\midsagittal-maternal-fetal-assembly.json",
+      "bytes": 1282,
+      "sha256": "7e87bb03d8e0ab8246bfcb6cc1fa03895c1c5f42d9c736d4b339f887ea7d3afc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "e262cea506c42393ce45b1650447ab09494b392a9347543d5b938bfae0a8682c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\strict\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "e262cea506c42393ce45b1650447ab09494b392a9347543d5b938bfae0a8682c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\superseded-e\\canonical\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\cuts-amnion-neck-refined\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "c2b048cc34e2d9359868cbac8fe1292b159172ad4241e0195fbdf2790b54ad7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-f\\cuts-amnion-neck-refined\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts-amnion-neck-refined\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "e262cea506c42393ce45b1650447ab09494b392a9347543d5b938bfae0a8682c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts-amnion-neck-refined\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "e262cea506c42393ce45b1650447ab09494b392a9347543d5b938bfae0a8682c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-e\\cuts\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\cuts\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "b993c799d32df1d4bd7455ffdd64ae9f241e7635b77b031e0ea77d338750ff05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\proof-d\\cuts\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "a923f4dfe2f12d694e0c308d04a3a1244a5f052e10c1e592371a2c2e7cbcb90e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\diagnostics\\exact-coronal-uteroplacental-fetal-axis.json",
+      "bytes": 1275,
+      "sha256": "c2b048cc34e2d9359868cbac8fe1292b159172ad4241e0195fbdf2790b54ad7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2\\canonical\\strict\\export\\sections\\coronal-posterior-offset-uteroplacental-fetal-axis.json",
+      "bytes": 1269,
+      "sha256": "db91b772c887176c1fe9a65d7e105b48f910661be2ea0558cf9950157e28e350"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

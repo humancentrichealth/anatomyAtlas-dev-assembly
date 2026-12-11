@@ -1,0 +1,9 @@
+{
+  "job": "DEV-ASSEMBLY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:assembly:registered-maternal-gravida-uteroplacental-amniotic-and-fetal-in-utero-spatial-assembly-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Late-gestational cephalic fetal teaching assembly in a common metre chart. It includes the maternal myofascial wall cut window, gravid uterus and amniotic membrane, posterior discoid placental tissue, apposed umbilical cord and three spatially distinct fluid domains.",
+  "openScope": "Specimen fitting, clinical and visitor admission, detailed villous perfusion and maternal spiral inlets, separate umbilical vessel flow, fused cord insertions, longitudinal growth calibration and individual limb motion remain open. The fetal fluid lumen is a gastric bubble and the maternal sample is a resolved placental intervillous blood compartment.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave70\\dev-assembly-maternal-fetal-r2"
+}
